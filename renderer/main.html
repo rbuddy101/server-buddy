@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Server Buddy</title>
+    <style>
+        html {
+            font-family: sans-serif;
+            background: #2B2E3B;
+            color: #9FEAF9;
+        }
+    </style>
+    <link rel="stylesheet" href="main.css">
+    <script>
+        if (typeof module === 'object') {
+            window.module = module;
+            module = undefined;
+        }
+    </script>
+    <script type="text/javascript" src="../Assets/js/jQuery.js"></script>
+    <script type="text/javascript" src="../Assets/js/jquery.mask.js"></script>
+
+    <script src="../Assets/js/chart.min.js"></script>
+
+
+    <script>
+        if (window.module)
+            module = window.module;
+    </script>
+</head>
+
+<body>
+    <div class="main wrapper">
+
+        <!-- <div class="halfer animated-hands" style="padding-right:0px; opacity:0;">
+                <img id="robot-hands" src="../Assets/img/robot-hands.png">
+                <img
+                    width="500px;"
+                    class="shoe-icon rotate3d"
+                    src="../Assets/img/shoe-icon.svg">
+            </div> -->
+        <div class="halfer"
+            style=" opacity: 0;margin: auto!important;position: relative;max-width: 535px;padding: 25vh 0px 0px 0px;filter: drop-shadow(2px 4px 30px #07002b);text-align: center;">
+            <form class="login form" onsubmit="return false">
+                <!-- <label for="username">Username</label> -->
+                <input style="max-width: 300px; margin: auto;" spellcheck="false" name="username" type="email"
+                    id="username" placeholder="Username">
+                <!-- <label for="password">Password</label> -->
+                <input style="max-width: 300px; margin: auto; margin-top: 20px;" spellcheck="false" name="password"
+                    type="password" id="password" placeholder="Password">
+                <button class="btn" id="login-submit" style="margin-top: 20px; width: 126px;">Login</button>
+                <button class="btn btn-secondary" id="register-button"
+                    style="border: 2px solid rgba(255, 255, 255, 0.336)">Archive Info</button>
+            </form>
+        </div>
+
+    </div>
+
+    <div class="window-controls-bar"></div>
+    <div class="window-controls">
+        <div id="close"></div>
+        <div id="minimize"></div>
+        <div id="maximize"></div>
+    </div>
+
+    </div>
+    <div id="alert-button"></div>
+    <div id="settings-button"></div>
+    <div id="system-button"></div>
+    <div id="defender-button"></div>
+    <div id="console-button"></div>
+    <p id="subLevel"></p>
+    <div id="footer-buttons">
+        <div class="cpu-counter">
+            <div class="comp-info">
+                <div class="cpu-chart" id="cpu-chart" dnt></div>
+                <p id="cpu-text" class="comp-text">CPU</p>
+            </div>
+            <div class="comp-info">
+                <div class="ram-chart" id="ram-chart" dnt></div>
+                <p id="ram-text" class="comp-text">RAM</p>
+            </div>
+            <div class="comp-info">
+                <div class="net-chart" id="net-chart" dnt></div>
+                <p id="net-text" class="comp-text">Mbps</p>
+            </div>
+            <p id="version-num" class="comp-text"></p>
+        </div>
+    </div>
+    <div id="login-button"></div>
+    <p id="active-users"></p>
+    <div id="loot-graphic-container">
+        <div class="loot-inner"></div>
+    </div>
+    <script>
+        require('./app')
+    </script>
+</body>
+
+</html>

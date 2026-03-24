@@ -1,0 +1,8 @@
+.github/
+.vscode/
+docs/
+CONTRIBUTING.md
+SECURITY.md
+THIRD_PARTY_NOTICES.md
+server-buddy-*.tgz
+server_buddy-*.tgz

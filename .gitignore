@@ -1,0 +1,68 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Local/private files
+private/
+.env
+.env.test
+
+# Dependencies and caches
+node_modules/
+jspm_packages/
+.npm
+.cache
+.cache/
+.eslintcache
+.nyc_output
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.yarn-integrity
+
+# Build and coverage output
+build/Release/
+coverage/
+dist/
+.next/
+.nuxt/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+*.lcov
+*.tgz
+*.tsbuildinfo
+
+# Runtime and reports
+pids/
+*.pid
+*.pid.lock
+*.seed
+report.*.*.*.*.json
+
+# Tooling
+typings/
+lib-cov/
+.grunt/
+bower_components/
+.lock-wscript
+.tern-port
+.node_repl_history
+
+# OS files
+.DS_Store
+
+# Local test artifacts
+test.html
+dataDumps/
+tlsapi.exe
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+ipban64/logfile*.txt
